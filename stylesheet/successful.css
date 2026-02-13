@@ -1,0 +1,123 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+}
+
+/* section one */
+.section-one{
+    position: sticky;
+    top: 0px;
+}
+.section-one a{
+    text-decoration: none;
+    color: #000000c5;
+    font-size: 20px;
+}
+.navdiv-container{
+    /* border: 1px solid blueviolet; */
+    display: flex;
+    justify-content: space-between;
+    background-color: transparent;
+}
+.navdiv1{
+    display: flex;
+    justify-content: space-evenly;
+    /* border: 1px solid rgb(226, 43, 43); */
+    width: 60%;
+    align-items: center;
+}
+.navdiv1 h1{
+    color: #050505d2;
+    font-size: 33px;
+}
+.navlink{
+    /* border: 1px solid blueviolet; */
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+}
+.navdiv2{
+    /* border: 1px solid blueviolet; */
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navicon{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    /* border: 1px solid blueviolet; */
+}
+
+.navdiv2 .fa-sharp{
+    display: none;
+}
+.peter{
+    color: #000000b1;
+}
+
+
+@media screen and (max-width:750px ){
+    
+.navdiv2 .fa-sharp{
+    display: flex;
+    /* color: #ffffffaf; */
+}
+.navicon .peter{
+    display: none;
+}
+.navlink{
+    width: 20%;
+}
+.navlink a{
+    display: none;
+}
+
+}
+
+
+.section-one2{
+    width: 100%;
+    margin-top: 100px;
+    margin-bottom: 150px;
+    /* border: 1px solid green; */
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    
+}
+
+
+.section-one-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    border: 3px solid rgb(0, 0, 0);
+    padding-top:50px ;
+    padding-bottom: 70px;
+}
+
+.div1 p{
+    font-size: 46px;
+}
+.div2 i{
+    font-size: 50px;
+}
+
+.div3 p{
+    font-size: 26px;
+}
+
+.div4 button{
+    margin-top: 30px;
+    padding: 15px 35px;
+    border: none;
+    background-color: #000000;
+    color: #FFFFFF;
+
+    
+}

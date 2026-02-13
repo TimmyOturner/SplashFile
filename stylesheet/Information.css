@@ -1,0 +1,343 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+}
+
+/* section one */
+.section-one a{
+    text-decoration: none;
+    color: #000000c5;
+    font-size: 20px;
+}
+.navdiv-container{
+    /* border: 1px solid blueviolet; */
+    display: flex;
+    justify-content: space-between;
+    background-color: transparent;
+}
+.navdiv1{
+    display: flex;
+    justify-content: space-evenly;
+    /* border: 1px solid rgb(226, 43, 43); */
+    width: 60%;
+    align-items: center;
+}
+.navdiv1 h1{
+    color: #050505d2;
+    font-size: 33px;
+}
+.navlink{
+    /* border: 1px solid blueviolet; */
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+}
+.navdiv2{
+    /* border: 1px solid blueviolet; */
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navicon{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    /* border: 1px solid blueviolet; */
+}
+
+.navdiv2 .fa-sharp{
+    display: none;
+}
+.peter{
+    color: #000000b1;
+}
+
+
+@media screen and (max-width:750px ){
+    
+.navdiv2 .fa-sharp{
+    display: flex;
+    /* color: #ffffffaf; */
+}
+.navicon .peter{
+    display: none;
+}
+.navlink{
+    width: 20%;
+}
+.navlink a{
+    display: none;
+}
+
+}
+
+
+/* section-two */
+.information a{
+    text-decoration: none;
+    color: #000;
+}
+
+.information{
+    /* border:1px solid blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.express{
+    /* border:1px solid rgb(238, 255, 0); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imagdiv{
+    height: 90px;
+    margin-top: 10px;
+    /* border:1px solid rgb(238, 255, 0); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imgg{
+    width: 50%;
+    height: 75%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    /* border:1px solid rgb(255, 8, 8); */
+}
+.mag1{
+    height: 70%;
+    width: 45%;
+}
+.mag2{
+    height: 70%;
+    width: 45%;
+    /* border: 1px solid powderblue; */
+}
+.hrrr{
+    /* border: 1px solid black; */
+    width: 100%;
+    display: flex;
+    margin-bottom: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.hrr{
+    display: flex;
+    gap: 10px;
+    width: 75%;
+    /* border: 1px solid rgb(255, 0, 0); */
+
+}
+.pit{
+    width: 48%;
+}
+
+
+.input-section{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.input-section-container{
+    width: 75%;
+ 
+    /* border: 1px solid pink; */
+}
+
+.div-section-one{
+    width: 100%;
+    
+}
+.div-section-two{
+    display: flex;
+    width: 100%;
+    gap: 21px;
+    /* border:1px solid pink ; */
+}
+.div-section-one input{
+    width: 100%;
+    max-width: 100%;
+    padding: 15px 0;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.div-section-two input{
+    width: 50%;
+    padding: 15px 0;
+    margin-top: 8px 0;
+    margin-bottom: 8px;
+}
+.div-section-three input{
+    width: 100%;
+    padding: 15px 0;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+
+.section-three{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+.section-three-container{
+    width: 75%;
+
+}
+.checkbox1{
+    display: flex;
+    align-items: center;
+        /* border:1px solid pink ; */
+}
+.checkbox{
+    display: flex;
+        /* border:1px solid rgb(0, 0, 0) ; */
+        align-items:baseline;
+        justify-content: space-between;
+}
+.checkbox button{
+    padding:15px 20px;
+    border: #000000;
+    background-color: #000000;
+    color: #FFFFFF;
+    border-radius: 1px;
+}
+/* .checkbox1 input{
+    background-color: #000000;
+} */
+/* input[type="checkbox"]:checked{
+    background-color: #000000;
+    -moz-appearance: none;
+    appearance: none;
+    -webkit-appearance: none;
+    width: 13px;
+    height: 13px;
+    color: white;
+    /* border: 1px solid black; */
+    /* display: inline; */
+
+
+
+
+
+
+
+
+
+
+/* footer section */
+
+
+.footer-section{
+    background-color: #ffffff;
+    width: 90%;
+    margin-top: 100px;
+    
+}
+.pott{
+    width: 100%;
+    /* border: 10px solid pink; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foot-container{
+    /* background-color: blue; */
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 50px 100px 50px 100px;
+    border-bottom: 1px solid rgba(201, 196, 196, 0.826);
+}
+.dydx{
+    /* margin-top: -106px; */
+    position: relative;
+
+}
+.foot-container a{
+    text-decoration: none;
+    color: #000000b2;
+    font-size: 17px;
+}
+.foot-container h3{
+    color: #000000;
+    font-size: 23px;
+}
+.foot-container h1{
+    font-size: 33px;
+    color: #000000;
+}
+.endiv{
+    display: flex;
+    /* justify-content: space-between; */
+    padding-top: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 20px;
+}
+.endiv h1{
+    font-size: 36px;
+    margin: 0px;
+}
+.div1{
+    width: 80%;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    /* border: 1px solid pink; */
+}
+.div2{
+    display: flex;
+    width: 20%;
+    /* border: 1px solid pink; */
+    align-items: center;
+    justify-content:space-evenly;
+}
+.endiv p{
+    color: #000000b2;
+    margin: 0;
+
+}
+.endiv a{
+    color: #000000b2;
+
+
+}
+.more{
+    color: #000000;
+
+}
+.moree a{
+    text-decoration: none;
+}
+
+@media (max-width: 750px){
+    .foot-container{
+        display: flex;
+        justify-content: center;
+        padding: 0;
+        /* padding: 50px 70px 50px 70px; */
+    }
+    .endiv{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 0;
+    
+    }
+    .div1{
+        width: 70%;
+    }
+    .div2{
+        width: 70%;
+    }
+
+}
